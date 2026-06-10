@@ -61,7 +61,7 @@ export default function Eliminatorias({ resultados = {}, terceros = [], onWinner
 
   const r64 = [
     { id: 73, a: "2A", b: "2B" }, { id: 74, a: "1E", b: "3A/B/C/D/F" },
-    { id: 75, a: "1F", b: "2C" }, { id: 76, a: "1E", b: "2F" },
+    { id: 75, a: "1F", b: "2C" }, { id: 76, a: "1C", b: "2F" },
     { id: 77, a: "1I", b: "3C/D/F/G/H" }, { id: 78, a: "2E", b: "2I" },
     { id: 79, a: "1A", b: "3C/E/F/H/I" }, { id: 80, a: "1L", b: "3E/H/I/J/K" },
     { id: 81, a: "1D", b: "3B/E/F/I/J" }, { id: 82, a: "1G", b: "3A/E/H/I/J" },

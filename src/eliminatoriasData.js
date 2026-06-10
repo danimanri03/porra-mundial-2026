@@ -2,7 +2,7 @@ export const dieciseisavosBase = [
   { id: 73, local: "2A", visitante: "2B" },
   { id: 74, local: "1E", visitante: "3ABCDF" },
   { id: 75, local: "1F", visitante: "2C" },
-  { id: 76, local: "1E", visitante: "2F" },
+  { id: 76, local: "1C", visitante: "2F" },
   { id: 77, local: "1I", visitante: "3CDFGHI" },
   { id: 78, local: "2E", visitante: "2I" },
   { id: 79, local: "1A", visitante: "3CEFH I" },
